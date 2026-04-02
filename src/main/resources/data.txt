@@ -1,0 +1,93 @@
+[DOC 1]
+Title: Redis Overview
+Content:
+Redis is an in-memory data structure store used as a database, cache, and message broker.
+It supports data structures such as strings, hashes, lists, sets, and sorted sets.
+Redis is commonly used for caching to improve application performance.
+
+---
+
+[DOC 2]
+Title: Kafka Basics
+Content:
+Apache Kafka is a distributed event streaming platform used for building real-time data pipelines.
+It allows producers to send messages to topics and consumers to read from those topics.
+Kafka ensures high throughput and fault tolerance.
+
+---
+
+[DOC 3]
+Title: REST vs gRPC
+Content:
+REST is an architectural style that uses HTTP and JSON for communication.
+gRPC is a high-performance RPC framework that uses Protocol Buffers and HTTP/2.
+gRPC is faster and more efficient, while REST is simpler and widely adopted.
+
+---
+
+[DOC 4]
+Title: Microservices Architecture
+Content:
+Microservices architecture is a design pattern where applications are built as a collection of small, independent services.
+Each service is loosely coupled and communicates via APIs.
+This architecture improves scalability and deployment flexibility.
+
+---
+
+[DOC 5]
+Title: Load Balancing
+Content:
+Load balancing distributes incoming traffic across multiple servers.
+It improves availability and reliability of applications.
+Common algorithms include round-robin, least connections, and IP hashing.
+
+---
+
+[DOC 6]
+Title: Caching Strategies
+Content:
+Caching improves performance by storing frequently accessed data in memory.
+Common strategies include write-through, write-back, and cache-aside.
+Cache invalidation is one of the hardest problems in distributed systems.
+
+---
+
+[DOC 7]
+Title: Database Indexing
+Content:
+An index is a data structure that improves the speed of data retrieval.
+Indexes reduce query time but increase storage and write overhead.
+Common types include B-tree and hash indexes.
+
+---
+
+[DOC 8]
+Title: CAP Theorem
+Content:
+The CAP theorem states that a distributed system can only guarantee two of the following:
+Consistency, Availability, and Partition Tolerance.
+Most real-world systems choose availability and partition tolerance.
+
+---
+
+[DOC 9]
+Title: WebSockets vs SSE
+Content:
+WebSockets provide full-duplex communication between client and server.
+Server-Sent Events (SSE) allow servers to push updates to clients over HTTP.
+WebSockets are better for real-time bidirectional communication.
+
+---
+
+[DOC 10]
+Title: Rate Limiting
+Content:
+Rate limiting restricts the number of requests a client can make in a given time.
+It protects systems from abuse and overload.
+Common techniques include token bucket and leaky bucket algorithms.
+
+
+[DOC 11]
+Title: Arjun theorem
+content: 
+Arjun theorem says keep it simple always. In architecture, always keep it simple. 
